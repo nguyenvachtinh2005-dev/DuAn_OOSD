@@ -311,8 +311,8 @@ bookstore1/
 │
 ├── database/
 │   ├── QLCH_Sach.sql
-│   ├── migrations/                 # Dự kiến bổ sung
-│   └── seed/                       # Dự kiến bổ sung
+│   ├── migrations/                 
+│   └── seed/                       
 │
 ├── docs/
 │   ├── requirements/
@@ -355,11 +355,11 @@ bookstore1/
 │   │   │       │   ├── ReportPdfService.java
 │   │   │       │   └── SimulatedOnlinePayment.java
 │   │   │       │
-│   │   │       ├── dto/            # Dự kiến bổ sung
-│   │   │       ├── enums/          # Dự kiến bổ sung
-│   │   │       ├── exception/      # Dự kiến bổ sung
-│   │   │       ├── validation/     # Dự kiến bổ sung
-│   │   │       └── util/           # Dự kiến bổ sung
+│   │   │       ├── dto/            
+│   │   │       ├── enums/         
+│   │   │       ├── exception/      
+│   │   │       ├── validation/    
+│   │   │       └── util/          
 │   │   │
 │   │   ├── resources/
 │   │   │   ├── application.properties
